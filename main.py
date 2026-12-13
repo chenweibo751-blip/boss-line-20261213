@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Write the one line to a boss that would never be sent."""
+"""Write the one line to a boss that would never be sent.
+
+Names the exact moment: the 2 a.m. deck, final_v7_REAL, the stolen weekend.
+"""
 import os
 from pathlib import Path
 
